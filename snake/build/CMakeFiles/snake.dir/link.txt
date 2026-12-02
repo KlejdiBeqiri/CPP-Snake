@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/snake.dir/main.cpp.o -o snake -F/Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/System/Library/Frameworks  -Wl,-rpath,/opt/homebrew/opt/raylib/lib /opt/homebrew/opt/raylib/lib/libraylib.6.2.0.dylib -framework IOKit -framework Cocoa -framework OpenGL -framework OpenGL
